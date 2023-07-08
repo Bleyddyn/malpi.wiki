@@ -1,0 +1,3 @@
+I started looking into how to switch from a Fully Connected top layer to a Recurrent layer. Among other steps, I'll need to reshape the training data to add sequences. So far it looks like I'll need to implement a PyTorch data sampler that knows how to organize [DonkeyCar](https://www.donkeycar.com/) data by both batch (shuffled) and sequence (not shuffled, not crossing any time boundary).
+
+https://pytorch.org/docs/stable/data.html#torch.utils.data.Sampler
